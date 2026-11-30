@@ -317,7 +317,7 @@ class SpeekabooHandler:
         message = err.strerror
         match err.errno:
             case errno.EADDRINUSE:
-                message = "Address {protocol}://{addr}:{port} in use. Is there another instance running?"
+                message = f"Address {protocol}://{addr}:{port} in use. Is there another instance running?"
             case errno.EADDRNOTAVAIL:
                 message = f"Address {protocol}://{addr}:{port} is unavailable. Check your firewall."
             case -2 | -3:
