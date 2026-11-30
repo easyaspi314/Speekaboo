@@ -731,7 +731,7 @@ class DownloadVoicesTab(ttk.Frame, event.Observer):
         """
         Handler for adding manual voices
         """
-        path: Path|None = filedialogs.askfile(file_filter_opts={ "ONNX model": "*.onnx" }, title="Open an ONNX voice model")
+        path: Path|None = filedialogs.askfile(file_filter_opts="*.onnx", title="Open an ONNX voice model")
  
         if path is None: # user pressed cancel
             return
